@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Ayesha, a BS Software Engineering student interested in Web Development and Cyber Security.">
+  <title>Ayesha — BS Software Engineering Student</title>
+
+  <!-- Elegant Editorial & Readable Sans-Serif Fonts (with graceful fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Subtle Ambient Background Texture -->
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Ayesha — Home">
+        <span class="brand-text">Ayesha</span><span class="brand-dot" aria-hidden="true">.</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#interests" class="nav-link">Interests</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- ==================== 1. HOME / HERO ==================== -->
+    <section class="hero section" id="home">
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow hero-anim" style="--anim-delay: 0.05s">Portfolio &amp; Academic Profile</p>
+          <h1 class="hero-title hero-anim" style="--anim-delay: 0.14s">
+            Hello, I’m <span class="accent-italic shimmer-text">Ayesha</span>
+          </h1>
+          <p class="hero-subtitle hero-anim" style="--anim-delay: 0.24s">
+            <span class="subtitle-dot" aria-hidden="true"></span>
+            <span id="hero-role-text">BS Software Engineering Student</span>
+          </p>
+          <p class="hero-intro hero-anim" style="--anim-delay: 0.34s">
+            Building strong foundations in C++, programming fundamentals, and object-oriented design while exploring interests in Web Development and Cyber Security. Thoughtful about structure, clarity, and continuous learning.
+          </p>
+
+          <div class="hero-actions hero-anim" style="--anim-delay: 0.44s">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+
+          <dl class="hero-highlights hero-anim" style="--anim-delay: 0.54s">
+            <div class="highlight-item">
+              <dt>Degree</dt>
+              <dd>BS Software Engineering</dd>
+            </div>
+            <div class="highlight-item">
+              <dt>Interests</dt>
+              <dd>Web Dev &amp; Cyber Security</dd>
+            </div>
+            <div class="highlight-item">
+              <dt>Focus</dt>
+              <dd>Core Foundations</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual hero-anim" style="--anim-delay: 0.3s">
+          <div class="portrait-frame">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <div class="portrait-backdrop" aria-hidden="true"></div>
+            <figure class="portrait-card">
+              <!-- Replace assets/profile-placeholder.jpg with your own photograph whenever you're ready -->
+              <img
+                src="assets/profile-placeholder.jpg"
+                alt="Minimalist beige and brown profile picture placeholder for Ayesha"
+                class="portrait-image"
+                width="480"
+                height="640"
+              >
+              <figcaption class="portrait-caption">
+                <span class="caption-label">Profile Photo Placeholder</span>
+                <span class="caption-hint">Replace with your portrait</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Me section">
+        <span>Scroll</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ==================== 2. ABOUT ME ==================== -->
+    <section class="about section section-surface" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">01 / About Me</p>
+          <h2 class="section-title">Grounded in fundamentals, curious about what comes next.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story reveal">
+            <p class="lead-text">
+              I am <strong>Ayesha</strong>, a dedicated BS Software Engineering student committed to understanding how reliable, well-structured software is designed and built from the ground up.
+            </p>
+            <p>
+              My academic focus centers on mastering core programming concepts in C++, Programming Fundamentals, and Object-Oriented Programming (OOP). Beyond my current coursework, I have a growing personal interest in <strong>Web Development</strong> and <strong>Cyber Security</strong>—two areas I look forward to exploring further as my studies progress.
+            </p>
+            <p>
+              I value clarity, steady growth, and attention to detail. As I progress through my degree, I am using this space to document my learning journey and prepare a home for upcoming software projects.
+            </p>
+
+            <div class="interest-tags" aria-label="Core themes">
+              <span class="tag">Software Engineering</span>
+              <span class="tag">C++ &amp; OOP</span>
+              <span class="tag">Problem Solving</span>
+              <span class="tag">Continuous Learning</span>
+            </div>
+          </div>
+
+          <aside class="education-card interactive-card reveal" aria-labelledby="education-heading">
+            <div class="education-card-header">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10L12 5 2 10l10 5 10-5z"></path>
+                  <path d="M6 12v5c0 2 2.7 3.5 6 3.5s6-1.5 6-3.5v-5"></path>
+                </svg>
+              </span>
+              <h3 id="education-heading" class="card-title">Education</h3>
+            </div>
+
+            <div class="education-entry">
+              <span class="education-badge">Current Degree</span>
+              <h4 class="education-degree">Bachelor of Science in Software Engineering</h4>
+              <!-- Replace the placeholders below with your actual university details -->
+              <p class="education-meta">University Name Placeholder &middot; Expected Year</p>
+              <p class="education-detail">
+                Building a strong foundation in programming logic, C++ development, and object-oriented software design.
+              </p>
+            </div>
+
+            <div class="education-focus">
+              <h5 class="focus-heading">Learned Coursework Focus</h5>
+              <ul class="focus-list">
+                <li>C++</li>
+                <li>Programming Fundamentals</li>
+                <li>Object-Oriented Programming (OOP)</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. INTERESTS ==================== -->
+    <section class="interests section" id="interests">
+      <div class="container">
+        <div class="section-header section-header-center reveal">
+          <p class="eyebrow">02 / Interests</p>
+          <h2 class="section-title">Areas That Inspire Me</h2>
+          <p class="section-description">
+            Topics I am curious about and excited to explore as I continue my Software Engineering journey.
+          </p>
+        </div>
+
+        <div class="interests-grid">
+          <article class="interest-card interactive-card reveal" style="--reveal-delay: 0.08s">
+            <div class="interest-card-top">
+              <span class="interest-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2.5"></rect>
+                  <line x1="2" y1="9" x2="22" y2="9"></line>
+                  <circle cx="6" cy="6.5" r="0.8" fill="currentColor"></circle>
+                  <circle cx="9.2" cy="6.5" r="0.8" fill="currentColor"></circle>
+                  <polyline points="8.5 14 6.5 16 8.5 18"></polyline>
+                  <polyline points="15.5 14 17.5 16 15.5 18"></polyline>
+                  <line x1="13" y1="13.5" x2="11" y2="18.5"></line>
+                </svg>
+              </span>
+              <span class="interest-badge">Interest</span>
+            </div>
+            <h3 class="interest-title">Web Development</h3>
+            <p class="interest-desc">
+              Interested in how clean, structured, and responsive web experiences are thoughtfully designed and brought to life for users across every screen size.
+            </p>
+            <div class="interest-footer">
+              <span class="interest-line" aria-hidden="true"></span>
+              <span class="interest-note">Exploring modern interface principles</span>
+            </div>
+          </article>
+
+          <article class="interest-card interactive-card reveal" style="--reveal-delay: 0.18s">
+            <div class="interest-card-top">
+              <span class="interest-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2.5L20 6v6c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V6l8-3.5z"></path>
+                  <rect x="9" y="10.5" width="6" height="5" rx="1"></rect>
+                  <path d="M10.2 10.5V9a1.8 1.8 0 0 1 3.6 0v1.5"></path>
+                </svg>
+              </span>
+              <span class="interest-badge">Interest Only</span>
+            </div>
+            <h3 class="interest-title">Cyber Security</h3>
+            <p class="interest-desc">
+              Curiosity-driven interest in understanding how digital systems stay protected, how common risks emerge, and why security-minded thinking matters in software engineering.
+            </p>
+            <div class="interest-footer">
+              <span class="interest-line" aria-hidden="true"></span>
+              <span class="interest-note">Personal interest — not a listed skill or experience</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SKILLS ==================== -->
+    <section class="skills section section-surface" id="skills">
+      <div class="container">
+        <div class="section-header section-header-center reveal">
+          <p class="eyebrow">03 / Skills</p>
+          <h2 class="section-title">Technical Skills Learned</h2>
+          <p class="section-description">
+            Only the core programming skills I have actively learned as part of my BS Software Engineering studies.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card interactive-card reveal" style="--reveal-delay: 0.06s">
+            <div class="skill-card-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <span class="skill-index">01</span>
+            </div>
+            <h3 class="skill-title">C++</h3>
+            <p class="skill-desc">
+              Writing structured programs with clean syntax, strong typing, functions, arrays, pointers basics, and logical control flow.
+            </p>
+          </article>
+
+          <article class="skill-card interactive-card reveal" style="--reveal-delay: 0.14s">
+            <div class="skill-card-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                </svg>
+              </span>
+              <span class="skill-index">02</span>
+            </div>
+            <h3 class="skill-title">Programming Fundamentals</h3>
+            <p class="skill-desc">
+              Core problem-solving foundations covering variables, conditionals, loops, modular functions, debugging, and algorithmic thinking.
+            </p>
+          </article>
+
+          <article class="skill-card interactive-card reveal" style="--reveal-delay: 0.22s">
+            <div class="skill-card-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </span>
+              <span class="skill-index">03</span>
+            </div>
+            <h3 class="skill-title">Object-Oriented Programming (OOP)</h3>
+            <p class="skill-desc">
+              Designing reusable, organized software using classes, objects, encapsulation, abstraction, inheritance, and polymorphism.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. PROJECTS (INTERACTIVE SLIDER) ==================== -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="projects-header reveal">
+          <div class="section-header">
+            <p class="eyebrow">04 / Projects</p>
+            <h2 class="section-title">Portfolio &amp; Upcoming Work</h2>
+            <p class="section-description">
+              Browse through my current portfolio showcase and reserved slots for upcoming academic projects. No completed projects or experience have been fabricated.
+            </p>
+          </div>
+
+          <div class="slider-controls" aria-label="Project slider controls">
+            <span class="slider-counter" id="slider-counter" aria-live="polite">01 / 03</span>
+            <button
+              type="button"
+              class="slider-arrow"
+              id="slider-prev"
+              aria-label="Previous project slide"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+              </svg>
+            </button>
+            <button
+              type="button"
+              class="slider-arrow"
+              id="slider-next"
+              aria-label="Next project slide"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="project-slider reveal"
+          id="project-slider"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label="Projects showcase"
+          tabindex="0"
+        >
+          <div class="slider-viewport">
+            <div class="slider-track" id="slider-track">
+              <!-- Slide 1: Actual Current Portfolio Website -->
+              <article class="project-slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
+                <div class="project-slide-card interactive-card">
+                  <div class="project-media media-variant-1" aria-hidden="true">
+                    <span class="slide-badge">Current Build</span>
+                    <div class="media-mockup">
+                      <div class="mockup-bar">
+                        <span></span><span></span><span></span>
+                      </div>
+                      <div class="mockup-body">
+                        <div class="mockup-copy">
+                          <div class="mockup-line line-xs"></div>
+                          <div class="mockup-line line-lg"></div>
+                          <div class="mockup-line line-md"></div>
+                          <div class="mockup-btns">
+                            <span class="mockup-pill solid"></span>
+                            <span class="mockup-pill"></span>
+                          </div>
+                        </div>
+                        <div class="mockup-arch"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="project-slide-body">
+                    <div class="project-meta">
+                      <span class="project-status">This Website</span>
+                      <span class="project-category">Personal Portfolio</span>
+                    </div>
+                    <h3 class="project-title">Personal Portfolio Website</h3>
+                    <p class="project-desc">
+                      My responsive Software Engineering student portfolio designed in a Warm Beige, Soft Cream, and Coffee Brown palette—featuring smooth scroll animations, dedicated Interests and Skills sections, an interactive project slider, and a validated contact form.
+                    </p>
+                    <ul class="tech-list" aria-label="Project details">
+                      <li>Responsive Design</li>
+                      <li>Smooth Animations</li>
+                      <li>Interactive UI</li>
+                    </ul>
+                    <div class="project-footer">
+                      <a href="#home" class="project-action-link">
+                        <span>View Live Hero</span>
+                        <span aria-hidden="true">&uarr;</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 2: Future C++ & OOP Project Slot -->
+              <article class="project-slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
+                <div class="project-slide-card interactive-card">
+                  <div class="project-media media-variant-2" aria-hidden="true">
+                    <span class="slide-badge">Reserved Slot</span>
+                    <div class="media-code-window">
+                      <div class="mockup-bar">
+                        <span></span><span></span><span></span>
+                      </div>
+                      <div class="code-lines">
+                        <div class="mockup-line line-md"></div>
+                        <div class="mockup-line line-lg indent"></div>
+                        <div class="mockup-line line-sm indent"></div>
+                        <div class="mockup-line line-md indent"></div>
+                        <div class="mockup-line line-xs"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="project-slide-body">
+                    <div class="project-meta">
+                      <span class="project-status">Coming Soon</span>
+                      <span class="project-category">C++ / OOP</span>
+                    </div>
+                    <h3 class="project-title">Upcoming C++ &amp; OOP Project</h3>
+                    <p class="project-desc">
+                      An honest placeholder reserved for a future academic or personal project applying the C++, Programming Fundamentals, and Object-Oriented Programming (OOP) concepts I have learned.
+                    </p>
+                    <ul class="tech-list" aria-label="Planned foundations">
+                      <li>C++</li>
+                      <li>Programming Fundamentals</li>
+                      <li>OOP</li>
+                    </ul>
+                    <div class="project-footer">
+                      <span class="project-link-placeholder">Details will be added once completed</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 3: Open Placeholder Slot -->
+              <article class="project-slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
+                <div class="project-slide-card interactive-card">
+                  <div class="project-media media-variant-3" aria-hidden="true">
+                    <span class="slide-badge">Future Work</span>
+                    <div class="media-placeholder-slot">
+                      <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.4">
+                        <rect x="10" y="10" width="60" height="60" rx="14" stroke-dasharray="5 5"></rect>
+                        <line x1="40" y1="28" x2="40" y2="52"></line>
+                        <line x1="28" y1="40" x2="52" y2="40"></line>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="project-slide-body">
+                    <div class="project-meta">
+                      <span class="project-status">Placeholder</span>
+                      <span class="project-category">Open Slot</span>
+                    </div>
+                    <h3 class="project-title">Next Project Slot</h3>
+                    <p class="project-desc">
+                      Reserved space ready to showcase future coursework or personal software projects as I continue building experience during my BS Software Engineering degree.
+                    </p>
+                    <ul class="tech-list" aria-label="Slot status">
+                      <li>To Be Added</li>
+                      <li>Editable Card</li>
+                    </ul>
+                    <div class="project-footer">
+                      <span class="project-link-placeholder">Editable slide template in index.html</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="slider-dots" id="slider-dots" role="tablist" aria-label="Select project slide">
+            <button type="button" class="slider-dot is-active" role="tab" aria-selected="true" aria-label="Go to slide 1" data-slide="0"></button>
+            <button type="button" class="slider-dot" role="tab" aria-selected="false" aria-label="Go to slide 2" data-slide="1"></button>
+            <button type="button" class="slider-dot" role="tab" aria-selected="false" aria-label="Go to slide 3" data-slide="2"></button>
+          </div>
+        </div>
+
+        <p class="projects-note reveal">
+          Use the arrows, dots, keyboard arrow keys, or swipe to browse slides. Only this portfolio and honest future placeholders are shown.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== 6. CONTACT ==================== -->
+    <section class="contact section section-surface" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">05 / Contact</p>
+          <h2 class="section-title">Let’s Connect</h2>
+          <p class="section-description">
+            Feel free to reach out for academic collaborations, learning conversations, or future opportunities. Replace the placeholder details below with your own links.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Details Column -->
+          <div class="contact-info reveal">
+            <div class="contact-card interactive-card">
+              <span class="contact-card-label">Email (Placeholder)</span>
+              <div class="contact-email-row">
+                <a href="mailto:ayesha.email@example.com" class="contact-email-link" id="email-link">
+                  ayesha.email@example.com
+                </a>
+                <button type="button" class="copy-btn" id="copy-email-btn" data-email="ayesha.email@example.com" aria-label="Copy placeholder email address">
+                  Copy
+                </button>
+              </div>
+              <p class="contact-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="social-links">
+              <!-- Replace href URLs with your real GitHub and LinkedIn profiles -->
+              <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="social-card interactive-card">
+                <span class="social-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                </span>
+                <span class="social-copy">
+                  <span class="social-name">GitHub</span>
+                  <span class="social-handle">github.com/your-username</span>
+                </span>
+                <span class="social-arrow" aria-hidden="true">&nearr;</span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer" class="social-card interactive-card">
+                <span class="social-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </span>
+                <span class="social-copy">
+                  <span class="social-name">LinkedIn</span>
+                  <span class="social-handle">linkedin.com/in/your-username</span>
+                </span>
+                <span class="social-arrow" aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="contact-form-wrapper interactive-card reveal">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your Name</label>
+                  <input type="text" id="name" name="name" placeholder="Enter your name" autocomplete="name" required>
+                  <span class="field-error" id="name-error" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                  <span class="field-error" id="email-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="What would you like to discuss?" required>
+                <span class="field-error" id="subject-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                <span class="field-error" id="message-error" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Send Message</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+
+              <p class="form-note">
+                Submitting validates your message and opens a ready-to-send email draft addressed to the placeholder email above.
+              </p>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#home" class="brand footer-brand">
+        <span class="brand-text">Ayesha</span><span class="brand-dot" aria-hidden="true">.</span>
+      </a>
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Ayesha &middot; BS Software Engineering Student</p>
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        <span>Back to top</span>
+        <span aria-hidden="true">&uarr;</span>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
